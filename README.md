@@ -1,4 +1,3 @@
-
 # Hi there, I'm Surafel Melliyon 👋
 
 ### 💻 Full-Stack Developer | Ethiopia

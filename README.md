@@ -26,7 +26,7 @@ I'm a passionate Full-Stack Developer who enjoys building modern web application
 ---
 
 ### 📫 Connect with Me
-- LinkedIn: https://www.linkedin.com/in/surafel-melliyon-259b04320
+- LinkedIn: https://www.linkedin.com/in/surafel-melliyon
 - Email: surafelmelliyon111@gmail.com
 
 ---

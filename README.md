@@ -20,7 +20,7 @@ I'm a passionate Full-Stack Developer who enjoys building modern web application
 ### 🚀 Tech Stack
 - **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
 - **Backend:** Node.js, Express.js
-- **Database:** PostgreSQL, MySQL
+- **Database:** PostgreSQL, MySQL , MongoDB
 - **Tools:** Git, GitHub, VS Code, Postman
 
 ---
